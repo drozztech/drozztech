@@ -10,5 +10,5 @@
  A cada aprendizado novo, descobertas e novos projetos pessoais ou profissionais eu irei ir colocando nesse perfil, eu usarei ele quase como um diário de coisas que eu ando 
  aprendendo e praticando ! 
 
-<iframe src="https://assets.pinterest.com/ext/embed.html?id=644648134205725678" height="445" width="345" frameborder="0" scrolling="no" ></iframe>
+
 
